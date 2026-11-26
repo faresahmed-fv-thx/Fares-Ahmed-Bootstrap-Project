@@ -1,0 +1,274 @@
+/* المتغيرات والألوان العامة */
+:root {
+  --navy: #08132e;
+  --navy-light: #101f48;
+  --purple: #6c63ff;
+  --muted: #adb6cd;
+}
+
+/* التنسيق الأساسي */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  overflow-x: hidden;
+  background: var(--navy);
+  color: #fff;
+}
+
+section,
+header {
+  scroll-margin-top: 76px;
+}
+
+/* شريط التنقل والقائمة المنسدلة */
+.navbar {
+  background: rgba(8, 19, 46, .96);
+  border-bottom: 1px solid rgba(255, 255, 255, .08);
+}
+
+.navbar-brand,
+.navbar-brand span {
+  color: #fff;
+}
+
+.navbar-brand span {
+  color: var(--purple);
+}
+
+.nav-link {
+  color: #dfe3f5;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #fff;
+}
+
+.navbar-toggler {
+  border: 0;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.dropdown-menu {
+  background: var(--navy-light);
+}
+
+.dropdown-item {
+  color: #fff;
+}
+
+.dropdown-item:hover {
+  background: var(--purple);
+}
+
+/* الأزرار والألوان النصية */
+.btn-primary {
+  --bs-btn-bg: var(--purple);
+  --bs-btn-border-color: var(--purple);
+  --bs-btn-hover-bg: #5750d8;
+  --bs-btn-hover-border-color: #5750d8;
+}
+
+.text-purple {
+  color: #aaa4ff !important;
+}
+
+.text-white-50 {
+  color: var(--muted) !important;
+}
+
+/* قسم البداية والإحصاءات */
+.hero {
+  min-height: 620px;
+  display: flex;
+  align-items: center;
+  padding-top: 120px;
+  background: linear-gradient(135deg, var(--navy), #0d1b3f);
+}
+
+.hero img {
+  width: 100%;
+  height: 430px;
+  object-fit: cover;
+}
+
+.stats {
+  background: var(--navy-light);
+}
+
+.stats strong,
+.stats span {
+  display: block;
+}
+
+.stats strong {
+  font-size: 2rem;
+}
+
+.stats span {
+  color: var(--muted);
+}
+
+/* أقسام المحتوى والبطاقات */
+.section-title {
+  max-width: 650px;
+}
+
+.section-alt {
+  background: #0a1735;
+}
+
+.card {
+  background: var(--navy-light);
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, .08);
+}
+
+/* معرض الأعمال */
+.portfolio-card {
+  height: 300px;
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: var(--navy-light);
+}
+
+.portfolio-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.portfolio-card div {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 45px 20px 16px;
+  background: linear-gradient(transparent, rgba(5, 12, 31, .95));
+}
+
+.portfolio-card small {
+  color: #aaa4ff;
+}
+
+.portfolio-card h3 {
+  margin: 3px 0 0;
+  font-size: 1.2rem;
+}
+
+/* فريق العمل وروابط التواصل */
+.team-card img {
+  height: 280px;
+  object-fit: cover;
+  object-position: top;
+}
+
+.socials {
+  display: flex;
+  gap: 8px;
+}
+
+.team-card .socials {
+  justify-content: center;
+}
+
+.socials a {
+  width: 36px;
+  height: 36px;
+  display: inline-grid;
+  place-items: center;
+  border: 1px solid rgba(255, 255, 255, .15);
+  border-radius: 50%;
+  color: #fff;
+  text-decoration: none;
+}
+
+.socials a:hover {
+  background: var(--purple);
+}
+
+/* نموذج التواصل */
+.form-control,
+.form-select {
+  background: #09152f;
+  border-color: rgba(255, 255, 255, .12);
+  color: #fff;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background: #09152f;
+  color: #fff;
+  border-color: var(--purple);
+  box-shadow: 0 0 0 .2rem rgba(108, 99, 255, .15);
+}
+
+/* تذييل الصفحة */
+footer {
+  background: #060f27;
+}
+
+footer a {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--muted);
+  text-decoration: none;
+}
+
+footer a.navbar-brand {
+  display: inline-block;
+  color: #fff;
+}
+
+footer .socials a {
+  display: inline-grid;
+}
+
+/* تنسيق الأجهزة اللوحية */
+@media (max-width: 991.98px) {
+  .navbar-collapse {
+    padding: 12px;
+    background: var(--navy-light);
+    border-radius: 8px;
+  }
+
+  .hero {
+    min-height: auto;
+    text-align: center;
+  }
+
+  .hero .d-flex {
+    justify-content: center;
+  }
+
+  .hero img {
+    height: 360px;
+  }
+}
+
+/* تنسيق الهواتف */
+@media (max-width: 767.98px) {
+  .hero {
+    padding-top: 110px;
+  }
+
+  .hero h1 {
+    font-size: 2.5rem;
+  }
+
+  .hero img {
+    height: 300px;
+  }
+
+  .portfolio-card {
+    height: 270px;
+  }
+
+  .team-card img {
+    height: 340px;
+  }
+}
